@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.FinixCloner" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">#0F6B69</item>
+        <item name="colorPrimaryDark">#0B3D3C</item>
+        <item name="colorAccent">#12B3A8</item>
+    </style>
+</resources>
